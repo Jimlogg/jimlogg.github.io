@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 76 680 330" role="img" aria-labelledby="t">
+  <title id="t">Cross-section of the rebuilt retaining wall: poured footing with rebar, concrete core with rebar, stone facing, cap stone, weep hole, haunch, and a drainage bed of crushed stone wrapped in filter fabric with a perforated pipe</title>
+  <defs>
+    <pattern id="stone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.2" fill="#c9c2b6"/>
+      <circle cx="9" cy="8" r="2.6" fill="#bdb5a8"/>
+      <circle cx="4" cy="10" r="1.4" fill="#d3ccc1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b8f71"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 13px; fill: #4a4844; }
+    .side { font-size: 11px; letter-spacing: .06em; fill: #9e9a93; }
+    .water { fill: #557a5c; }
+    .lead { stroke: #9e9a93; stroke-width: 1; fill: none; }
+  </style>
+
+  <!-- soil -->
+  <rect x="0" y="320" width="680" height="100" fill="#e9e0d0"/>
+  <rect x="0" y="110" width="290" height="210" fill="#e9e0d0"/>
+  <line x1="0" y1="110" x2="290" y2="110" stroke="#8f8a80" stroke-width="1.5"/>
+    <line x1="367" y1="320" x2="680" y2="320" stroke="#8f8a80" stroke-width="1.5"/>
+  <text class="side" x="20" y="98">HIGH SIDE</text>
+  <text class="side" x="590" y="312">LOW SIDE</text>
+
+  <!-- poured footing with rebar -->
+  <rect x="180" y="340" width="270" height="48" fill="#dcd7ce" stroke="#4a4844" stroke-width="1.5"/>
+  <line x1="192" y1="378" x2="438" y2="378" stroke="#7a6a58" stroke-width="2.5"/>
+
+  <!-- drainage bed: crushed stone wrapped in filter fabric -->
+  <path d="M290 140 C 244 140 214 160 214 198 L214 306 C 214 326 236 336 290 336 Z" fill="#f3efe8"/>
+  <path d="M290 140 C 244 140 214 160 214 198 L214 306 C 214 326 236 336 290 336 Z" fill="url(#stone)"/>
+  <path d="M290 140 C 244 140 214 160 214 198 L214 306 C 214 326 236 336 290 336" fill="none" stroke="#4a4844" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <!-- perforated pipe -->
+  <circle cx="250" cy="262" r="14" fill="#ffffff" stroke="#4a4844" stroke-width="2"/>
+  <g fill="#4a4844"><circle cx="241" cy="258" r="1.6"/><circle cx="250" cy="254" r="1.6"/><circle cx="259" cy="258" r="1.6"/><circle cx="244" cy="268" r="1.6"/><circle cx="256" cy="268" r="1.6"/></g>
+
+  <!-- concrete core with rebar -->
+  <rect x="290" y="110" width="40" height="230" fill="#dcd7ce" stroke="#4a4844" stroke-width="1.5"/>
+  <path d="M302 118 V368 H262" fill="none" stroke="#7a6a58" stroke-width="2.5"/>
+  <path d="M318 118 V368 H358" fill="none" stroke="#7a6a58" stroke-width="2.5"/>
+
+  <!-- stone facing -->
+  <g fill="#cfc8bb" stroke="#4a4844" stroke-width="1.5">
+    <rect x="331" y="114" width="36" height="38" rx="7"/>
+    <rect x="331" y="156" width="36" height="38" rx="7"/>
+    <rect x="331" y="198" width="36" height="38" rx="7"/>
+    <rect x="331" y="240" width="36" height="38" rx="7"/>
+    <rect x="331" y="298" width="36" height="22" rx="6"/>
+  </g>
+  <!-- cap stone -->
+  <rect x="284" y="92" width="90" height="20" rx="9" fill="#e4dfd6" stroke="#4a4844" stroke-width="1.5"/>
+  <!-- weep hole through the wall -->
+  <line x1="290" y1="284" x2="372" y2="292" stroke="#4a4844" stroke-width="6" stroke-linecap="round"/>
+  <line x1="290" y1="284" x2="372" y2="292" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <!-- haunch -->
+  <rect x="368" y="322" width="44" height="18" fill="#dcd7ce" stroke="#4a4844" stroke-width="1.5"/>
+
+  <!-- water path -->
+  <line x1="120" y1="178" x2="206" y2="190" stroke="#6b8f71" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="120" y1="232" x2="206" y2="236" stroke="#6b8f71" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="250" y1="186" x2="250" y2="240" stroke="#6b8f71" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="378" y1="294" x2="420" y2="306" stroke="#6b8f71" stroke-width="2" marker-end="url(#arr)"/>
+  <text class="water" x="20" y="160">Water from the high side</text>
+
+  <!-- left labels -->
+  <text x="20" y="208">Filter fabric</text>
+  <path class="lead" d="M100 204 H214"/>
+  <text x="20" y="266">Perforated pipe</text>
+  <path class="lead" d="M124 262 H236"/>
+  <text x="20" y="306">3/4" crushed stone</text>
+  <path class="lead" d="M150 302 H246"/>
+  <text x="20" y="372">Poured footing with rebar</text>
+  <path class="lead" d="M182 368 H192"/>
+
+  <!-- right labels -->
+  <text x="470" y="106">Cap stone</text>
+  <path class="lead" d="M376 102 H464"/>
+  <text x="470" y="146">Concrete core with rebar</text>
+  <path class="lead" d="M318 142 H330 M368 142 H464"/>
+  <text x="470" y="186">Stone facing</text>
+  <path class="lead" d="M368 182 H464"/>
+  <text x="470" y="270">Weep hole</text>
+  <path class="lead" d="M372 286 L464 266"/>
+  <text x="470" y="350">Haunch</text>
+  <path class="lead" d="M412 334 L464 346"/>
+</svg>
