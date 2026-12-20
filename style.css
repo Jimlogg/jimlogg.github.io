@@ -133,6 +133,5 @@ article .prose ul { padding-left: 1.1rem; line-height: 1.7; margin: 0 0 1rem; }
 @media (min-width: 768px) { .pile { columns: 2; column-gap: 3rem; } .pile .book { break-inside: avoid; } }
 .back + header { margin-top: 1.5rem; }
 
-/* Links inside paragraphs */
-.prose a { text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
-.prose a:hover { text-decoration-color: currentColor; }
+/* Links inside paragraphs: arrow like the LinkedIn link, color change on hover */
+.prose a:hover { color: var(--accent); }
